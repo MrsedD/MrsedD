@@ -2,6 +2,8 @@
 
 Skills: Python / HTML / CSS / JS
 
+-  Keep practice python
+
 -  I’m currently learning С# and Java
 
 
